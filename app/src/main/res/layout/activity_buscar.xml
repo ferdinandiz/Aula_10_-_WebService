@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView style="@style/TituloTela"
+            android:text="Consultar contato" />
+        <TextView style="@style/SubtituloTela"
+            android:text="GET · consultar.php?id=..." />
+        <EditText
+            android:id="@+id/edtId" style="@style/CampoEntrada"
+            android:hint="ID do contato"
+            android:inputType="number"
+            android:maxLength="9" />
+        <Button
+            android:id="@+id/btnBuscar"
+            style="@style/BotaoAcao"
+            android:text="Buscar" />
+        <ProgressBar
+            android:id="@+id/progresso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_cartao"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+            <TextView
+                style="@style/SubtituloTela"
+                android:text="Nome" />
+            <TextView
+                android:id="@+id/txtNome"
+                style="@style/TextoResultado" />
+            <TextView
+                style="@style/SubtituloTela"
+                android:layout_marginTop="14dp"
+                android:text="Telefone" />
+            <TextView
+                android:id="@+id/txtTelefone"
+                style="@style/TextoResultado" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/txtMensagem"
+            style="@style/SubtituloTela"
+            android:layout_marginTop="14dp"
+            android:text="Digite um ID para consultar." />
+        <Button
+            android:id="@+id/btnVoltar"
+            style="@style/BotaoSecundario"
+            android:text="Voltar" />
+    </LinearLayout>
+</ScrollView>

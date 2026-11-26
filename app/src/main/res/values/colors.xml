@@ -1,0 +1,10 @@
+<resources>
+    <color name="azul">#2375C5</color>
+    <color name="azul_escuro">#173B5C</color>
+    <color name="laranja">#E77727</color>
+    <color name="texto">#263445</color>
+    <color name="cinza">#667789</color>
+    <color name="fundo">#F5F8FC</color>
+    <color name="borda">#DCE5EF</color>
+    <color name="branco">#FFFFFF</color>
+</resources>

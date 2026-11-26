@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:orientation="vertical">
+        <TextView
+            style="@style/TituloTela"
+            android:text="Excluir contato" />
+        <TextView
+            style="@style/SubtituloTela"
+            android:text="GET · deletar.php?id=..." />
+        <EditText
+            android:id="@+id/edtId"
+            style="@style/CampoEntrada"
+            android:hint="ID do contato"
+            android:inputType="number"
+            android:maxLength="9" />
+        <Button
+            android:id="@+id/btnConferir"
+            style="@style/BotaoSecundario"
+            android:text="Conferir contato" />
+        <TextView
+            android:id="@+id/txtContato"
+            style="@style/TextoResultado" />
+        <Button
+            android:id="@+id/btnExcluir"
+            style="@style/BotaoAcao"
+            android:backgroundTint="@color/laranja"
+            android:text="Excluir (com confirmação)" />
+        <ProgressBar
+            android:id="@+id/progresso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/txtMensagem"
+            style="@style/SubtituloTela"
+            android:layout_marginTop="16dp"
+            android:text="A exclusão afeta o banco compartilhado do laboratório." />
+        <Button
+            android:id="@+id/btnVoltar"
+            style="@style/BotaoSecundario" android:text="Voltar" />
+    </LinearLayout>
+</ScrollView>

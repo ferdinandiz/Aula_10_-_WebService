@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/fundo">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+        <TextView
+            style="@style/TituloTela"
+            android:text="Aula 10 · WebServices" />
+        <TextView
+            style="@style/SubtituloTela"
+            android:textAlignment="center"
+            android:layout_marginTop="8dp"
+            android:text="Agenda de contatos\n Android (Java) + PHP + MySQL" />
+        <TextView
+            style="@style/SubtituloTela"
+            android:layout_marginTop="12dp"
+            android:text="Laboratório compartilhado: os contatos são reais no servidor de testes e podem ser alterados por todos." />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cartao"
+            android:padding="18dp"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical">
+            <Button
+                android:id="@+id/btnBuscar"
+                style="@style/BotaoAcao"
+                android:text="Buscar contato por ID" />
+            <Button
+                android:id="@+id/btnInserir"
+                style="@style/BotaoAcao"
+                android:text="Cadastrar contato" />
+            <Button
+                android:id="@+id/btnListar"
+                style="@style/BotaoAcao"
+                android:text="Listar contatos (RecyclerView)" />
+            <Button
+                android:id="@+id/btnAtualizar"
+                style="@style/BotaoSecundario"
+                android:text="Atualizar contato" />
+            <Button
+                android:id="@+id/btnDeletar"
+                style="@style/BotaoSecundario" android:text="Excluir contato" />
+        </LinearLayout>
+        <TextView
+            style="@style/SubtituloTela"
+            android:layout_marginTop="24dp"
+            android:text="https://ferdinandizdoom.com · Os endpoints usam GET nesta API didática." />
+    </LinearLayout>
+</ScrollView>
